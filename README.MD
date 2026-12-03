@@ -18,9 +18,21 @@ Meu direcionamento profissional é a engenharia de inteligência artificial, com
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Machine_Learning-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=111E32" />
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/kakeven/Oraculo">Oráculo</a></h3>
-<p>Projeto experimental de um mestre de RPG assistido por IA. Arquitetura voltada ao processamento de documentos, recuperação de regras, revisão humana e persistência do estado de campanhas.</p>
-<img src="https://img.shields.io/badge/RAG-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/LLMs-5AA8F5?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/SQLite-5686B3?style=flat-square&logo=sqlite&logoColor=white&labelColor=111E32" />
+<h3>
+  <a href="https://github.com/kakeven/Lab-Engenharia-IA">
+    Laboratório de Engenharia de IA
+  </a>
+</h3>
+
+<p>Projeto de aprendizado prático em engenharia de inteligência artificial, explorando algoritmos, processamento de linguagem natural, embeddings, busca vetorial, RAG e métricas de avaliação.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" alt="Python" />
+  <img src="https://img.shields.io/badge/NLP-5AA8F5?style=flat-square&labelColor=111E32" alt="NLP" />
+  <img src="https://img.shields.io/badge/RAG-FF927E?style=flat-square&labelColor=111E32" alt="RAG" />
+  <img src="https://img.shields.io/badge/Embeddings-8B5CF6?style=flat-square&labelColor=111E32" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Algoritmos-009688?style=flat-square&labelColor=111E32" alt="Algoritmos" />
+</p>
 </td>
 </tr>
 <tr>
