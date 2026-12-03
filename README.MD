@@ -1,8 +1,8 @@
 <h1 align="center">Kauã Benício</h1>
-<p align="center"><b>Engenharia de Software · Backend · Inteligência Artificial</b></p>
 <p align="center">
-  <a href="#projetos-de-inteligência-artificial"><img src="https://img.shields.io/badge/Ver-projetos-FF927E?style=for-the-badge&logo=github&logoColor=white&labelColor=111E32" alt="Projetos" /></a>
-  <a href="https://www.linkedin.com/in/kakeven"><img src="https://img.shields.io/badge/Contato-LinkedIn-5AA8F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111E32" alt="LinkedIn" /></a>
+  <img src="./assets/banner.svg" 
+       alt="Kauã Benício — Software Engineering & AI"
+       width="100%" />
 </p>
 
 Sou estudante de Engenharia de Software na Universidade Federal do Ceará (UFC), com experiência no desenvolvimento de aplicações comerciais, APIs REST, modelagem de dados e implantação de sistemas em produção.
