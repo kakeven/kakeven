@@ -1,4 +1,3 @@
-<h1 align="center">Kauã Benício</h1>
 <p align="center">
   <img src="./assets/rede_neural.svg" 
        alt="Kauã Benício — Software Engineering & AI"
