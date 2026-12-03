@@ -1,68 +1,97 @@
+<h1 align="center">Kauã Benício</h1>
+<p align="center"><b>Engenharia de Software · Backend · Inteligência Artificial</b></p>
 <p align="center">
-  <img src="./assets/banner.svg" alt="Kauã: construindo software útil em APIs, web, desktop e Android" width="100%" />
+  <a href="#projetos-de-inteligência-artificial"><img src="https://img.shields.io/badge/Ver-projetos-FF927E?style=for-the-badge&logo=github&logoColor=white&labelColor=111E32" alt="Projetos" /></a>
+  <a href="https://www.linkedin.com/in/kakeven"><img src="https://img.shields.io/badge/Contato-LinkedIn-5AA8F5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111E32" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <a href="#projetos-selecionados"><img src="https://img.shields.io/badge/Ver-projetos-FF927E?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=111E32" alt="Ver projetos selecionados" /></a>
-  <a href="https://www.linkedin.com/in/kakeven"><img src="https://img.shields.io/badge/Conversar-LinkedIn-5AA8F5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=111E32" alt="Conversar pelo LinkedIn" /></a>
-</p>
+Sou estudante de Engenharia de Software na Universidade Federal do Ceará (UFC), com experiência no desenvolvimento de aplicações comerciais, APIs REST, modelagem de dados e implantação de sistemas em produção.
 
-Estudo Engenharia de Software e desenvolvo aplicações de ponta a ponta. Gosto de transformar regras complexas em produtos simples de usar, com atenção a **APIs, dados e segurança aplicada**.
+Meu direcionamento profissional é a engenharia de inteligência artificial, com interesse em arquitetura de software, LLMs, RAG, algoritmos e eficiência computacional. Concilio projetos experimentais com soluções para problemas reais.
 
-## Projetos selecionados
+## Projetos de inteligência artificial
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/kakeven/cypher-android"><img src="./assets/card-cypher.svg" alt="Cypher Android" width="100%" /></a>
-<p>Finanças pessoais com transações, orçamentos, metas e faturas. Os dados ficam no dispositivo.</p>
-<p><img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white&amp;labelColor=111E32" alt="Vue 3" /> <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&amp;logo=ionic&amp;logoColor=white&amp;labelColor=111E32" alt="Ionic" /> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&amp;logo=capacitor&amp;logoColor=white&amp;labelColor=111E32" alt="Capacitor" /> <img src="https://img.shields.io/badge/SQLite-5686B3?style=flat-square&amp;logo=sqlite&amp;logoColor=white&amp;labelColor=111E32" alt="SQLite" /></p>
-
+<h3><a href="https://github.com/kakeven/Artigo-SD">Artigo-SD</a></h3>
+<p>Laboratório experimental de diagnóstico e recuperação de falhas em microserviços. Concepção de cenários controlados e comparação de estratégias envolvendo Random Forest, memória persistente e LLMs.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Machine_Learning-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=111E32" />
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/kakeven/Passworld"><img src="./assets/card-passworld.svg" alt="PassWorld" width="100%" /></a>
-<p>Cofre de senhas com API em FastAPI e interface Vue. Usa Argon2id e AES-256-GCM no arquivo de dados.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white&amp;labelColor=111E32" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white&amp;labelColor=111E32" alt="FastAPI" /> <img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white&amp;labelColor=111E32" alt="Vue 3" /> <img src="https://img.shields.io/badge/Criptografia-FF927E?style=flat-square&amp;labelColor=111E32" alt="Criptografia aplicada" /></p>
-
+<h3><a href="https://github.com/kakeven/Oraculo">Oráculo</a></h3>
+<p>Projeto experimental de um mestre de RPG assistido por IA. Arquitetura voltada ao processamento de documentos, recuperação de regras, revisão humana e persistência do estado de campanhas.</p>
+<img src="https://img.shields.io/badge/RAG-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/LLMs-5AA8F5?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/SQLite-5686B3?style=flat-square&logo=sqlite&logoColor=white&labelColor=111E32" />
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/kakeven/TaskFlow-API"><img src="./assets/card-taskflow.svg" alt="TaskFlow" width="100%" /></a>
-<p>API com autenticação JWT e regras de prioridade, acompanhada de um cliente desktop em Tauri.</p>
-<p><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white&amp;labelColor=111E32" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white&amp;labelColor=111E32" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white&amp;labelColor=111E32" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&amp;logo=tauri&amp;logoColor=white&amp;labelColor=111E32" alt="Tauri" /></p>
-<p><a href="https://github.com/kakeven/taskflow-desktop">Ver o cliente desktop</a></p>
+<h3><a href="https://github.com/kakeven/M-M_IA">M&M IA</a></h3>
+<p>Assistente experimental para criação de personagens de RPG, combinando recuperação semântica de informações, modelos de linguagem e validação determinística de custos.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/ChromaDB-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/Ollama-5AA8F5?style=flat-square&labelColor=111E32" />
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/kakeven/Agenda-digital"><img src="./assets/card-agenda.svg" alt="Agenda Digital" width="100%" /></a>
-<p>Agenda de clientes com busca, calendário e acompanhamento de faturamento usando SQLite.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white&amp;labelColor=111E32" alt="Python" /> <img src="https://img.shields.io/badge/Tkinter-5AA8F5?style=flat-square&amp;logo=python&amp;logoColor=white&amp;labelColor=111E32" alt="Tkinter" /> <img src="https://img.shields.io/badge/SQLite-5686B3?style=flat-square&amp;logo=sqlite&amp;logoColor=white&amp;labelColor=111E32" alt="SQLite" /></p>
-
+<h3><a href="https://github.com/kakeven/Damas_RL">Damas RL</a></h3>
+<p><em>Em desenvolvimento.</em> Projeto de estudo de algoritmos de decisão e aprendizado por reforço. O escopo prevê Minimax, poda Alpha-Beta, funções heurísticas e Temporal Difference Learning, com implementação própria e comparação entre agentes.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Algoritmos-FF927E?style=flat-square&labelColor=111E32" /> <img src="https://img.shields.io/badge/RL-5AA8F5?style=flat-square&labelColor=111E32" />
 </td>
 </tr>
 </table>
 
-## Ferramentas que uso
+## Projetos de engenharia de software
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kakeven/Passworld"><img src="./assets/card-passworld.svg" alt="PassWorld" width="100%" /></a>
+<p>Cofre de senhas com API FastAPI, interface Vue, derivação de chaves Argon2id e criptografia AES-256-GCM.</p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Criptografia-FF927E?style=flat-square&labelColor=111E32" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kakeven/TaskFlow-API"><img src="./assets/card-taskflow.svg" alt="TaskFlow" width="100%" /></a>
+<p>API de gerenciamento de tarefas com autenticação JWT, regras de negócio, persistência em PostgreSQL e cliente desktop em Tauri.</p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white&labelColor=111E32" />
+<p><a href="https://github.com/kakeven/taskflow-desktop">Cliente desktop</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kakeven/cypher-android"><img src="./assets/card-cypher.svg" alt="Cypher Android" width="100%" /></a>
+<p>Aplicativo de finanças pessoais com transações, orçamentos, metas, cartões e armazenamento local.</p>
+<img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/SQLite-5686B3?style=flat-square&logo=sqlite&logoColor=white&labelColor=111E32" />
+</td>
+<td width="50%" valign="top">
+<h3>Sistemas comerciais — Tervo Software</h3>
+<p>Desenvolvimento de aplicações para clientes, incluindo sistema de gestão clínica em produção com agenda, pacientes, estoque, financeiro e controle de acesso.</p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=111E32" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=111E32" />
+<p><em>Código comercial privado.</em></p>
+</td>
+</tr>
+</table>
+
+## Tecnologias e ferramentas
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white&amp;labelColor=111E32" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white&amp;labelColor=111E32" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white&amp;labelColor=111E32" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white&amp;labelColor=111E32" alt="Android" />
-  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&amp;logo=tauri&amp;logoColor=white&amp;labelColor=111E32" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white&amp;labelColor=111E32" alt="Docker" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=111E32" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=111E32" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=111E32" />
+<img src="https://img.shields.io/badge/Vue%203-42B883?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=111E32" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=111E32" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=111E32" />
 </p>
 
-**Backend:** Python, FastAPI, SQLAlchemy e PostgreSQL  
-**Frontend:** Vue 3, JavaScript, HTML e CSS  
-**Apps e dados:** Capacitor, Tauri, Docker e SQLite
+**Backend:** Python, FastAPI, SQLAlchemy, APIs REST e JWT  
+**IA aplicada:** RAG, LLMs locais, embeddings, ChromaDB e busca vetorial  
+**Frontend e mobile:** Vue 3, JavaScript, Flutter, Dart, Ionic e Capacitor  
+**Dados e infraestrutura:** PostgreSQL, SQLite, Docker, Linux, Git e Caddy
 
-## O que me interessa construir
+## Interesses e estudos atuais
 
-- APIs com regras de negócio claras e testáveis.
-- Aplicações que tratam dados locais com cuidado.
-- Interfaces que tornam fluxos complexos mais fáceis de entender.
+- Algoritmos de busca, heurísticas e aprendizado por reforço.
+- Arquitetura de aplicações com LLMs e recuperação de informações.
+- Eficiência computacional de modelos de IA.
+- Sistemas distribuídos, observabilidade e confiabilidade.
 
 ## Contato
 
-Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/kakeven) ou explore meus [repositórios públicos](https://github.com/kakeven?tab=repositories).
+[LinkedIn](https://www.linkedin.com/in/kakeven) · [Repositórios públicos](https://github.com/kakeven?tab=repositories)
